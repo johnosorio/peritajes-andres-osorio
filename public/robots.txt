@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grupoparrajimenez.com/sitemap.xml

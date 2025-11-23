@@ -1,0 +1,14 @@
+Categoría,Elemento,Uso,Color Actual HEX,Color Actual HSL,Nuevo Color HEX,Notas del Diseñador
+Colores Principales,Primary,Botones principales - enlaces - acentos - CTAs,#00BCD4,"hsl(189, 94%, 43%)",,Color principal de la marca
+Colores Principales,Background,Fondo de la página,#0F172A,"hsl(222, 47%, 11%)",,Fondo oscuro principal
+Colores Principales,Card,Tarjetas - contenedores elevados,#1E293B,"hsl(217, 33%, 17%)",,Superficie de tarjetas
+Colores Principales,Accent,Elementos destacados - hover states,#00BCD4,"hsl(189, 94%, 43%)",,Color de acento
+Colores de Texto,Foreground,Texto principal - títulos,#F8FAFC,"hsl(210, 40%, 98%)",,Texto principal claro
+Colores de Texto,Muted Foreground,Texto secundario - descripciones,#94A3B8,"hsl(215, 20%, 65%)",,Texto atenuado
+Colores de Texto,Primary Foreground,Texto sobre color primary,#0F172A,"hsl(222, 47%, 11%)",,Texto sobre botones primary
+Colores de Texto,Card Foreground,Texto sobre tarjetas,#F8FAFC,"hsl(210, 40%, 98%)",,Texto dentro de tarjetas
+Colores de Estado,Destructive,Errores - eliminar - alertas críticas,#E53E3E,"hsl(0, 84%, 60%)",,Acciones destructivas
+Colores de Estado,Secondary,Botones secundarios,#1E293B,"hsl(217, 33%, 17%)",,Botones menos importantes
+Colores de UI,Border,Bordes de elementos,#1E293B,"hsl(217, 33%, 17%)",,Líneas divisorias
+Colores de UI,Input,Fondo de campos de entrada,#1E293B,"hsl(217, 33%, 17%)",,Inputs - textareas
+Colores de UI,Ring,Focus ring (enfoque),#00BCD4,"hsl(189, 94%, 43%)",,Anillo de enfoque al tabular

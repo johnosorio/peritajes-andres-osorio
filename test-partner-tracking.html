@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partner Tracking Test</title>
+</head>
+<body>
+    <h1>Partner Tracking Debug Tool</h1>
+    <div id="results"></div>
+
+    <script>
+        const results = document.getElementById('results');
+
+        // Test 1: Regular query params
+        const regularParams = new URLSearchParams(window.location.search);
+        const regularLocator = regularParams.get('partner_locator');
+
+        // Test 2: Hash-based query params
+        let hashLocator = null;
+        if (window.location.hash.includes('?')) {
+            const queryString = window.location.hash.split('?')[1];
+            const hashParams = new URLSearchParams(queryString);
+            hashLocator = hashParams.get('partner_locator');
+        }
+
+        // Test 3: Session storage
+        const sessionLocator = sessionStorage.getItem('partner_locator');
+
+        results.innerHTML = `
+            <h2>Current URL:</h2>
+            <p><code>${window.location.href}</code></p>
+
+            <h2>window.location.hash:</h2>
+            <p><code>${window.location.hash}</code></p>
+
+            <h2>window.location.search:</h2>
+            <p><code>${window.location.search}</code></p>
+
+            <h2>Test Results:</h2>
+            <ul>
+                <li><strong>Regular query params (window.location.search):</strong> ${regularLocator || 'NOT FOUND'}</li>
+                <li><strong>Hash-based query params (from hash):</strong> ${hashLocator || 'NOT FOUND'}</li>
+                <li><strong>Session storage:</strong> ${sessionLocator || 'NOT FOUND'}</li>
+            </ul>
+
+            <h2>Expected Value:</h2>
+            <p>If your URL is <code>https://grupoparrajimenez.com/#/?partner_locator=TEST123</code></p>
+            <p>The <strong>Hash-based query params</strong> should show: <strong>TEST123</strong></p>
+
+            <h2>Test Links:</h2>
+            <ul>
+                <li><a href="#/?partner_locator=TEST_METHOD1">Test: #/?partner_locator=TEST_METHOD1</a></li>
+                <li><a href="?partner_locator=TEST_METHOD2">Test: ?partner_locator=TEST_METHOD2</a></li>
+            </ul>
+        `;
+
+        console.log('DEBUG INFO:');
+        console.log('Full URL:', window.location.href);
+        console.log('Hash:', window.location.hash);
+        console.log('Search:', window.location.search);
+        console.log('Regular params locator:', regularLocator);
+        console.log('Hash params locator:', hashLocator);
+        console.log('Session locator:', sessionLocator);
+    </script>
+</body>
+</html>
